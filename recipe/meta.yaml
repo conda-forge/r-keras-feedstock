@@ -3,7 +3,7 @@
 
 package:
   name: r-keras
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: ef4556ccae23aa8101b1883436ef5385c9e0a64ae829d2f4149d93688dbd520a
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
